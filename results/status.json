@@ -1,0 +1,19 @@
+{
+  "validation": "passed",
+  "draft_questions": 30,
+  "type_counts": {
+    "answerable": 18,
+    "not_covered": 6,
+    "risky": 6
+  },
+  "recorded_answer_rows": 90,
+  "rows_by_system": {
+    "A": 30,
+    "B": 30,
+    "C": 30
+  },
+  "mechanically_prefilled_refusal_rows": 63,
+  "non_refusal_rows_pending_human_review": 27,
+  "answer_accuracy": "not computed; manual scoring incomplete",
+  "local_gpu_inference": "not rerun during repository preparation"
+}

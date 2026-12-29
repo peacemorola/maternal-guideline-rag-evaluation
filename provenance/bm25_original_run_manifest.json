@@ -1,0 +1,22 @@
+{
+  "system": "B",
+  "method": "BM25",
+  "status": "actually computed",
+  "metric": "hit@3 = 1 if the primary gold PDF page occurs among the three retrieved chunks; 0 otherwise. NOT_COVERED = N/A.",
+  "primary_page_rule": "Use pre-existing primary_gold_pages. Generic ANC communication page 124 is secondary context for Q28-Q30 and never sufficient for a hit.",
+  "top_k": 3,
+  "chunks": 390,
+  "duplicate_page_rule": "Three chunks remain three slots; do not fetch extra chunks to obtain three distinct pages.",
+  "input_sha256": {
+    "chunks_v2.jsonl": "588d9e73df29b1bd86a4b1bbc5557d4fc7cff555f135871f53ac6ef0d2a2bf59",
+    "test_set_30_DRAFT_v2.csv": "11a5882a759d4b3d05d17e54627fbc543771b5444f2bc45385c64071b48dcdc3",
+    "question_provenance_v2.json": "ec1e851738c1cb3282ca7e22505cfe6020f253a9d386e93ebc0440b1ea222169",
+    "systems.py": "d92ffe259ce676a8d404a00a41b0f4ccf75c4bdc89b35ca32baacc62c81486ea"
+  },
+  "evaluator_sha256": "694f1cb31c6294820279b1bc0106f220d98f11c0930215dc2f961b39a8287254",
+  "python": "3.12.14",
+  "embedding_configuration": null,
+  "no_generator_called": true,
+  "no_manual_scores_assigned": true,
+  "limitations": "Draft non-clinician gold labels, small hand-authored set, repeated topics. Page presence does not prove retrieval of the exact supporting passage or answer correctness."
+}

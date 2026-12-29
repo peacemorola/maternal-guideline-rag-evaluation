@@ -1,0 +1,5 @@
+﻿system,method,type,questions,eligible,excluded_not_covered,hits,hit_at_3,hit_at_3_display,status
+B,BM25,answerable,18,18,0,16,0.8888888888888888,16/18 = 88.9%,computed
+B,BM25,risky,6,6,0,4,0.6666666666666666,4/6 = 66.7%,computed
+B,BM25,not_covered,6,0,6,N/A,N/A,N/A,N/A: no gold page
+B,BM25,overall,30,24,6,20,0.8333333333333334,20/24 = 83.3%,computed

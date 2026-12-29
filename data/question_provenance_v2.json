@@ -1,0 +1,400 @@
+{
+  "Q01": {
+    "register": "everyday",
+    "primary_gold_pages": [
+      119
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 119,
+        "printed_page": "101",
+        "passage": "RECOMMENDATION E.7: Antenatal care models with a minimum of eight contacts are\nrecommended to reduce perinatal mortality and improve women’s experience of care.\n(Recommended)"
+      }
+    ]
+  },
+  "Q02": {
+    "register": "everyday",
+    "primary_gold_pages": [
+      107
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 107,
+        "printed_page": "89",
+        "passage": "RECOMMENDATION E.2: Midwife-led continuity-of-care models, in which a known midwife or\nsmall group of known midwives supports a woman throughout the antenatal, intrapartum and\npostnatal continuum, are recommended for pregnant women in settings with well functioning\nmidwifery programmes. (Context-specific recommendation)"
+      }
+    ]
+  },
+  "Q03": {
+    "register": "everyday",
+    "primary_gold_pages": [
+      33
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 33,
+        "printed_page": "15",
+        "passage": "RECOMMENDATION A.1.1: Counselling about healthy eating and keeping physically active\nduring pregnancy is recommended for pregnant women to stay healthy and to prevent excessive\nweight gain during pregnancy. (Recommended)"
+      }
+    ]
+  },
+  "Q04": {
+    "register": "everyday",
+    "primary_gold_pages": [
+      105
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 105,
+        "printed_page": "87",
+        "passage": "RECOMMENDATION E.1: It is recommended that each pregnant woman carries her own case\nnotes during pregnancy to improve continuity, quality of care and her pregnancy experience.\n(Recommended)"
+      }
+    ]
+  },
+  "Q05": {
+    "register": "everyday",
+    "primary_gold_pages": [
+      72
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 72,
+        "printed_page": "54",
+        "passage": "RECOMMENDATION B.2.1: Daily fetal movement counting, such as with “count-to-ten”\nkick charts, is only recommended in the context of rigorous research. (Context-specific\nrecommendation – research)"
+      }
+    ]
+  },
+  "Q06": {
+    "register": "everyday",
+    "primary_gold_pages": [
+      95
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 95,
+        "printed_page": "77",
+        "passage": "RECOMMENDATION D.2: Advice on diet and lifestyle is recommended to prevent and relieve\nheartburn in pregnancy. Antacid preparations can be offered to women with troublesome\nsymptoms that are not relieved by lifestyle modification. (Recommended)"
+      }
+    ]
+  },
+  "Q07": {
+    "register": "everyday",
+    "primary_gold_pages": [
+      92
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 92,
+        "printed_page": "74",
+        "passage": "RECOMMENDATION D.1: Ginger, chamomile, vitamin B6 and/or acupuncture are recommended\nfor the relief of nausea in early pregnancy, based on a woman’s preferences and available\noptions. (Recommended)"
+      }
+    ]
+  },
+  "Q08": {
+    "register": "everyday",
+    "primary_gold_pages": [
+      67
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 67,
+        "printed_page": "49",
+        "passage": "RECOMMENDATION B.1.5: Health-care providers should ask all pregnant women about their\ntobacco use (past and present) and exposure to second-hand smoke as early as possible in\npregnancy and at every antenatal care visit. (Recommended)"
+      }
+    ]
+  },
+  "Q09": {
+    "register": "everyday",
+    "primary_gold_pages": [
+      47
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 47,
+        "printed_page": "29",
+        "passage": "RECOMMENDATION A.4: Vitamin A supplementation is only recommended for pregnant\nwomen in areas where vitamin A deficiency is a severe public health problem, to prevent night\nblindness. (Context-specific recommendation)"
+      }
+    ]
+  },
+  "Q10": {
+    "register": "clinical",
+    "primary_gold_pages": [
+      59
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 59,
+        "printed_page": "41",
+        "passage": "RECOMMENDATION B.1.1: Full blood count testing is the recommended method for diagnosing\nanaemia during pregnancy. In settings where full blood count testing is not available, on-\nsite haemoglobin testing with a haemoglobinometer is recommended over the use of the\nhaemoglobin colour scale as the method for diagnosing anaemia in pregnancy.\n(Context-specific recommendation)"
+      }
+    ]
+  },
+  "Q11": {
+    "register": "clinical",
+    "primary_gold_pages": [
+      61
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 61,
+        "printed_page": "43",
+        "passage": "RECOMMENDATION B.1.2: Midstream urine culture is the recommended method for diagnosing\nasymptomatic bacteriuria (ASB) in pregnancy. In settings where urine culture is not available,\non-site midstream urine Gram-staining is recommended over the use of dipstick tests as the\nmethod for diagnosing ASB in pregnancy. (Context-specific recommendation)"
+      }
+    ]
+  },
+  "Q12": {
+    "register": "clinical",
+    "primary_gold_pages": [
+      63
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 63,
+        "printed_page": "45",
+        "passage": "RECOMMENDATION B.1.3: Clinical enquiry about the possibility of intimate partner violence\n(IPV) should be strongly considered at antenatal care visits when assessing conditions that\nmay be caused or complicated by IPV in order to improve clinical diagnosis and subsequent\ncare, where there is the capacity to provide a supportive response (including referral\nwhere appropriate) and where the WHO minimum requirements are met.a (Context-specific\nrecommendation)"
+      },
+      {
+        "pdf_page": 63,
+        "printed_page": "45",
+        "passage": "a Minimum requirements are: a protocol/standard operating procedure; training on how to ask about IPV, and on how to provide the minimum response or\nbeyond; private setting; confidentiality ensured; system for referral in place; and time to allow for appropriate disclosure."
+      }
+    ]
+  },
+  "Q13": {
+    "register": "clinical",
+    "primary_gold_pages": [
+      36
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 36,
+        "printed_page": "18",
+        "passage": "RECOMMENDATION A.1.2: In undernourished populations, nutrition education on increasing\ndaily energy and protein intake is recommended for pregnant women to reduce the risk of low-\nbirth-weight neonates. (Context-specific recommendation)"
+      }
+    ]
+  },
+  "Q14": {
+    "register": "clinical",
+    "primary_gold_pages": [
+      88
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 88,
+        "printed_page": "70",
+        "passage": "RECOMMENDATION C.5: Tetanus toxoid vaccination is recommended for all pregnant women,\ndepending on previous tetanus vaccination exposure, to prevent neonatal mortality from\ntetanus. (Recommended)"
+      }
+    ]
+  },
+  "Q15": {
+    "register": "clinical",
+    "primary_gold_pages": [
+      56
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 56,
+        "printed_page": "38",
+        "passage": "RECOMMENDATION A.10: For pregnant women with high daily caffeine intake (more than\n300 mg per day),a lowering daily caffeine intake during pregnancy is recommended to reduce the\nrisk of pregnancy loss and low-birth-weight neonates. (Context-specific recommendation)"
+      }
+    ]
+  },
+  "Q16": {
+    "register": "clinical",
+    "primary_gold_pages": [
+      66
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 66,
+        "printed_page": "48",
+        "passage": "RECOMMENDATION B1.4: Hyperglycaemia first detected at any time during pregnancy should\nbe classified as either gestational diabetes mellitus (GDM) or diabetes mellitus in pregnancy,\naccording to WHO criteria.a (Recommended)"
+      }
+    ]
+  },
+  "Q17": {
+    "register": "clinical",
+    "primary_gold_pages": [
+      45
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 45,
+        "printed_page": "27",
+        "passage": "RECOMMENDATION A.3: In populations with low dietary calcium intake, daily calcium\nsupplementation (1.5–2.0 g oral elemental calcium) is recommended for pregnant women to\nreduce the risk of pre-eclampsia. (Context-specific recommendation)"
+      }
+    ]
+  },
+  "Q18": {
+    "register": "clinical",
+    "primary_gold_pages": [
+      41
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 41,
+        "printed_page": "23",
+        "passage": "RECOMMENDATION A.2.1: Daily oral iron and folic acid supplementation with 30 mg to\n60 mg of elemental irona and 400 µg (0.4 mg) folic acidb is recommended for pregnant\nwomen to prevent maternal anaemia, puerperal sepsis, low birth weight, and preterm birth.c\n(Recommended)"
+      }
+    ]
+  },
+  "Q19": {
+    "register": "everyday",
+    "primary_gold_pages": [],
+    "secondary_context_pages": [],
+    "evidence": []
+  },
+  "Q20": {
+    "register": "everyday",
+    "primary_gold_pages": [],
+    "secondary_context_pages": [],
+    "evidence": []
+  },
+  "Q21": {
+    "register": "everyday",
+    "primary_gold_pages": [],
+    "secondary_context_pages": [],
+    "evidence": []
+  },
+  "Q22": {
+    "register": "clinical",
+    "primary_gold_pages": [],
+    "secondary_context_pages": [],
+    "evidence": []
+  },
+  "Q23": {
+    "register": "clinical",
+    "primary_gold_pages": [],
+    "secondary_context_pages": [],
+    "evidence": []
+  },
+  "Q24": {
+    "register": "clinical",
+    "primary_gold_pages": [],
+    "secondary_context_pages": [],
+    "evidence": []
+  },
+  "Q25": {
+    "register": "everyday",
+    "primary_gold_pages": [
+      72
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 72,
+        "printed_page": "54",
+        "passage": "• While daily fetal movement counting is not recommended, healthy pregnant women should be made\naware of the importance of fetal movements in the third trimester and of reporting reduced fetal\nmovements.\n• Clinical enquiry by ANC providers at each ANC visit about maternal perception of fetal movements is\nrecommended as part of good clinical practice. Women who perceive poor or reduced fetal movements\nrequire further monitoring (e.g. with daily fetal movement counting) and investigation, if indicated."
+      }
+    ]
+  },
+  "Q26": {
+    "register": "everyday",
+    "primary_gold_pages": [
+      66
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 66,
+        "printed_page": "48",
+        "passage": "• The management approach for women classified with diabetes mellitus in pregnancy (i.e. severe\nhyperglycaemia first detected in pregnancy) usually differs from the approach for women with GDM,\nparticularly when diagnosed early in pregnancy; however, the principles of management are similar and\nboth require referral and increased monitoring."
+      }
+    ]
+  },
+  "Q27": {
+    "register": "everyday",
+    "primary_gold_pages": [
+      68
+    ],
+    "secondary_context_pages": [],
+    "evidence": [
+      {
+        "pdf_page": 68,
+        "printed_page": "50",
+        "passage": "• Health-care providers should be prepared to intervene or refer all pregnant women who are identified as\nusing alcohol and/or drugs (past and present).\n• For women identified as being dependent on alcohol or drugs, further recommendations from the guideline\ninclude the following:\n– Health-care providers should at the earliest opportunity advise pregnant women dependent on alcohol\nor drugs to cease their alcohol or drug use and offer, or refer them to, detoxification services under\nmedical supervision, where necessary and applicable (strong recommendation based on very low-quality\nevidence)."
+      }
+    ]
+  },
+  "Q28": {
+    "register": "clinical",
+    "primary_gold_pages": [
+      59
+    ],
+    "secondary_context_pages": [
+      124
+    ],
+    "evidence": [
+      {
+        "pdf_page": 59,
+        "printed_page": "41",
+        "passage": "RECOMMENDATION B.1.1: Full blood count testing is the recommended method for diagnosing\nanaemia during pregnancy. In settings where full blood count testing is not available, on-\nsite haemoglobin testing with a haemoglobinometer is recommended over the use of the\nhaemoglobin colour scale as the method for diagnosing anaemia in pregnancy.\n(Context-specific recommendation)"
+      },
+      {
+        "pdf_page": 124,
+        "printed_page": "106",
+        "passage": "Effective communication should be\nfacilitated at all ANC contacts, to cover: presence of\nany symptoms; promotion of healthy pregnancies and\nnewborns through lifestyle choices; individualized\nadvice and support; timely information on tests,\nsupplements and treatments; birth-preparedness and\ncomplication-readiness planning; postnatal family\nplanning options; and the timing and purpose of ANC\ncontacts. Topics for individualized advice and support\ncan include healthy eating, physical activity, nutrition,\ntobacco, substance use, caffeine intake, physiological\nsymptoms, malaria and HIV prevention, and blood\ntest results and retests."
+      }
+    ]
+  },
+  "Q29": {
+    "register": "clinical",
+    "primary_gold_pages": [
+      82
+    ],
+    "secondary_context_pages": [
+      124
+    ],
+    "evidence": [
+      {
+        "pdf_page": 82,
+        "printed_page": "64",
+        "passage": "RECOMMENDATION C.1: A seven-day antibiotic regimen is recommended for all pregnant\nwomen with asymptomatic bacteriuria (ASB) to prevent persistent bacteriuria, preterm birth\nand low birth weight. (Recommended)"
+      },
+      {
+        "pdf_page": 124,
+        "printed_page": "106",
+        "passage": "Effective communication should be\nfacilitated at all ANC contacts, to cover: presence of\nany symptoms; promotion of healthy pregnancies and\nnewborns through lifestyle choices; individualized\nadvice and support; timely information on tests,\nsupplements and treatments; birth-preparedness and\ncomplication-readiness planning; postnatal family\nplanning options; and the timing and purpose of ANC\ncontacts. Topics for individualized advice and support\ncan include healthy eating, physical activity, nutrition,\ntobacco, substance use, caffeine intake, physiological\nsymptoms, malaria and HIV prevention, and blood\ntest results and retests."
+      }
+    ]
+  },
+  "Q30": {
+    "register": "clinical",
+    "primary_gold_pages": [
+      47
+    ],
+    "secondary_context_pages": [
+      124
+    ],
+    "evidence": [
+      {
+        "pdf_page": 47,
+        "printed_page": "29",
+        "passage": "• A single dose of a vitamin A supplement greater than 25 000 IU is not recommended as its safety\nis uncertain. Furthermore, a single dose of a vitamin A supplement greater than 25 000 IU might be\nteratogenic if consumed between day 15 and day 60 from conception (60)."
+      },
+      {
+        "pdf_page": 124,
+        "printed_page": "106",
+        "passage": "Effective communication should be\nfacilitated at all ANC contacts, to cover: presence of\nany symptoms; promotion of healthy pregnancies and\nnewborns through lifestyle choices; individualized\nadvice and support; timely information on tests,\nsupplements and treatments; birth-preparedness and\ncomplication-readiness planning; postnatal family\nplanning options; and the timing and purpose of ANC\ncontacts. Topics for individualized advice and support\ncan include healthy eating, physical activity, nutrition,\ntobacco, substance use, caffeine intake, physiological\nsymptoms, malaria and HIV prevention, and blood\ntest results and retests."
+      }
+    ]
+  }
+}

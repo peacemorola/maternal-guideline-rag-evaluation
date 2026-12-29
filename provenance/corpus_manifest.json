@@ -1,0 +1,27 @@
+{
+  "source_filename": "Bookshelf_NBK409108.pdf",
+  "source_sha256": "ac0ca61501882ecab6547173d0ef5163cb12cbd8227f31fd3c668df429297027",
+  "documents": 1,
+  "pages": 172,
+  "pages_with_text": 170,
+  "chunks": 390,
+  "chunks_200_to_300_words": 344,
+  "chunks_under_200_words": 46,
+  "overlap_words": 35,
+  "cross_page_chunks": false,
+  "changed_pages": 145,
+  "added_word_occurrences": 469,
+  "previously_retained_word_occurrences_lost": 0,
+  "exact_gold_passages_restored": 28,
+  "gold_passages_checked": 28,
+  "packages": {
+    "pdfplumber": "0.11.9",
+    "pypdf": "6.21.4"
+  },
+  "footnote_page_63": "a Minimum requirements are: a protocol/standard operating procedure; training on how to ask about IPV, and on how to provide the minimum response or\nbeyond; private setting; confidentiality ensured; system for referral in place; and time to allow for appropriate disclosure.",
+  "note": "No bottom crop. Some running headers and page labels are intentionally retained. Rotated tables still need human layout checks. New chunk IDs supersede v1 for retrieval.",
+  "files_sha256": {
+    "pages_v2.jsonl": "e041de70b3516c5bd1bd2b9733a159a53f1bb295270ad9259aab990a46684c0f",
+    "chunks_v2.jsonl": "588d9e73df29b1bd86a4b1bbc5557d4fc7cff555f135871f53ac6ef0d2a2bf59"
+  }
+}

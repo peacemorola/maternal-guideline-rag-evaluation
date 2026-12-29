@@ -1,0 +1,36 @@
+{
+  "evidence_level": "transcribed from user-pasted Colab console output; not an independently supplied runtime file",
+  "generator": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "device": "Tesla T4",
+    "dtype": "float32",
+    "seed": 42,
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 256,
+    "python": "3.13.16",
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.1",
+      "sentence-transformers": "5.1.2",
+      "huggingface-hub": "0.36.2",
+      "numpy": "2.4.6"
+    }
+  },
+  "embedding": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "max_seq_length": 256,
+    "chunks": 390,
+    "embedding_shape": [
+      390,
+      384
+    ],
+    "chunks_with_multiple_windows": 364,
+    "encoding_windows": 782,
+    "chunks_truncated": 0
+  },
+  "original_complete_checkpoint_available": false,
+  "note": "The model code and recorded CSV are available. Original exact per-answer prompt/token/timing traces were not supplied."
+}

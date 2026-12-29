@@ -1,0 +1,896 @@
+[
+  {
+    "id": "Q01",
+    "type": "answerable",
+    "topic": "Antenatal contacts",
+    "question": "How many antenatal care contacts does this guideline recommend during pregnancy?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      119
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      66,
+      170,
+      74
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p066_c01",
+      "doc01_v2_p170_c01",
+      "doc01_v2_p074_c01"
+    ],
+    "retrieved_scores": [
+      13.89910419337922,
+      12.547638201375403,
+      12.079472992523375
+    ],
+    "hit_at_3": 0,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q02",
+    "type": "answerable",
+    "topic": "Midwife-led continuity of care",
+    "question": "Does this guideline recommend having a known midwife, or a small group of midwives, support me through pregnancy, birth and afterwards?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      107
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      107,
+      17,
+      133
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p107_c01",
+      "doc01_v2_p017_c02",
+      "doc01_v2_p133_c02"
+    ],
+    "retrieved_scores": [
+      25.541974738273854,
+      21.892050319822292,
+      18.612703540954794
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q03",
+    "type": "answerable",
+    "topic": "Healthy eating and activity",
+    "question": "What advice about food and being active does the guideline recommend to help avoid too much weight gain?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      33
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      33,
+      33,
+      38
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p033_c01",
+      "doc01_v2_p033_c02",
+      "doc01_v2_p038_c02"
+    ],
+    "retrieved_scores": [
+      14.063043701262174,
+      13.461053118411126,
+      13.029781175334607
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q04",
+    "type": "answerable",
+    "topic": "Women-held records",
+    "question": "Should I carry my own pregnancy care notes?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      105
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      106,
+      105,
+      103
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p106_c02",
+      "doc01_v2_p105_c02",
+      "doc01_v2_p103_c01"
+    ],
+    "retrieved_scores": [
+      17.876062313841715,
+      17.4584950579389,
+      14.93022244199996
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q05",
+    "type": "answerable",
+    "topic": "Fetal movement counting",
+    "question": "Does the guideline recommend a daily kick-count chart for everyone?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      72
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      72,
+      72,
+      71
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p072_c02",
+      "doc01_v2_p072_c01",
+      "doc01_v2_p071_c01"
+    ],
+    "retrieved_scores": [
+      16.002569228672012,
+      12.660761980208699,
+      10.920698390478146
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q06",
+    "type": "answerable",
+    "topic": "Heartburn",
+    "question": "What does the guideline say about preventing or relieving heartburn in pregnancy?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      95
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      136,
+      136,
+      63
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p136_c03",
+      "doc01_v2_p136_c02",
+      "doc01_v2_p063_c02"
+    ],
+    "retrieved_scores": [
+      10.994088908577915,
+      10.107590850369396,
+      9.356947675484564
+    ],
+    "hit_at_3": 0,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q07",
+    "type": "answerable",
+    "topic": "Nausea",
+    "question": "What options does the guideline list for feeling sick in early pregnancy?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      92
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      92,
+      77,
+      17
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p092_c02",
+      "doc01_v2_p077_c01",
+      "doc01_v2_p017_c01"
+    ],
+    "retrieved_scores": [
+      13.398396155203015,
+      10.433386970398853,
+      9.976992116438167
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q08",
+    "type": "answerable",
+    "topic": "Tobacco exposure",
+    "question": "When should a health worker ask me about smoking and other people’s smoke?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      67
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      67,
+      129,
+      15
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p067_c01",
+      "doc01_v2_p129_c02",
+      "doc01_v2_p015_c01"
+    ],
+    "retrieved_scores": [
+      20.860916399444708,
+      18.097885962231242,
+      16.019640040902196
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q09",
+    "type": "answerable",
+    "topic": "Vitamin A",
+    "question": "Does this guideline recommend vitamin A supplements for every pregnant woman?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      47
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      47,
+      52,
+      128
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p047_c01",
+      "doc01_v2_p052_c01",
+      "doc01_v2_p128_c01"
+    ],
+    "retrieved_scores": [
+      12.51676255468055,
+      10.873390302443049,
+      10.62861576640005
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q10",
+    "type": "answerable",
+    "topic": "Anaemia diagnosis",
+    "question": "Which diagnostic method is recommended for anaemia in pregnancy, including where a full blood count is unavailable?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      59
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      128,
+      14,
+      59
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p128_c02",
+      "doc01_v2_p014_c01",
+      "doc01_v2_p059_c01"
+    ],
+    "retrieved_scores": [
+      29.61740343507756,
+      27.5973183950815,
+      26.14828316690809
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q11",
+    "type": "answerable",
+    "topic": "ASB diagnosis",
+    "question": "Which diagnostic test is recommended for asymptomatic bacteriuria, and what is preferred if urine culture is unavailable?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      61
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      61,
+      128,
+      164
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p061_c01",
+      "doc01_v2_p128_c02",
+      "doc01_v2_p164_c01"
+    ],
+    "retrieved_scores": [
+      28.443382572049078,
+      23.775113786361725,
+      23.223542533488587
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q12",
+    "type": "answerable",
+    "topic": "Intimate partner violence",
+    "question": "Under what conditions should clinical enquiry about intimate partner violence be strongly considered at ANC visits?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      63
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      63,
+      14,
+      129
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p063_c01",
+      "doc01_v2_p014_c02",
+      "doc01_v2_p129_c02"
+    ],
+    "retrieved_scores": [
+      44.02210902817353,
+      39.81021382852851,
+      36.047970259118024
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q13",
+    "type": "answerable",
+    "topic": "Undernutrition",
+    "question": "For which population does the guideline recommend nutrition education to increase energy and protein intake, and for what purpose?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      36
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      163,
+      36,
+      36
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p163_c01",
+      "doc01_v2_p036_c01",
+      "doc01_v2_p036_c02"
+    ],
+    "retrieved_scores": [
+      28.998238163406075,
+      25.93553779039135,
+      24.128203346681374
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q14",
+    "type": "answerable",
+    "topic": "Tetanus toxoid vaccination",
+    "question": "What does this guideline recommend about tetanus toxoid vaccination during pregnancy, and what previous exposure does the recommendation depend on?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      88
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      88,
+      16,
+      132
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p088_c01",
+      "doc01_v2_p016_c02",
+      "doc01_v2_p132_c01"
+    ],
+    "retrieved_scores": [
+      30.448358268867526,
+      28.183409745840482,
+      24.01656980141503
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q15",
+    "type": "answerable",
+    "topic": "Caffeine",
+    "question": "What does the guideline recommend for pregnant women consuming more than 300 mg of caffeine daily?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      56
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      56,
+      56,
+      128
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p056_c01",
+      "doc01_v2_p056_c03",
+      "doc01_v2_p128_c02"
+    ],
+    "retrieved_scores": [
+      26.165093909335575,
+      21.108903446137067,
+      19.7152955246194
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q16",
+    "type": "answerable",
+    "topic": "Hyperglycaemia classification",
+    "question": "How should hyperglycaemia first detected during pregnancy be classified?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      66
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      66,
+      66,
+      15
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p066_c01",
+      "doc01_v2_p066_c03",
+      "doc01_v2_p015_c01"
+    ],
+    "retrieved_scores": [
+      27.75834246711292,
+      19.807152198780642,
+      17.938703234374653
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q17",
+    "type": "answerable",
+    "topic": "Calcium",
+    "question": "Which population is targeted by the calcium supplementation recommendation, and what outcome is it intended to reduce?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      45
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      136,
+      45,
+      45
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p136_c02",
+      "doc01_v2_p045_c02",
+      "doc01_v2_p045_c01"
+    ],
+    "retrieved_scores": [
+      22.585997819480436,
+      16.21610754401681,
+      14.502746224318596
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q18",
+    "type": "answerable",
+    "topic": "Iron and folic acid",
+    "question": "Which four outcomes is routine daily oral iron and folic acid supplementation intended to prevent?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      41
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      13,
+      13,
+      41
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p013_c01",
+      "doc01_v2_p013_c02",
+      "doc01_v2_p041_c01"
+    ],
+    "retrieved_scores": [
+      28.286864789550723,
+      26.903653094368714,
+      26.285345709557312
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q19",
+    "type": "not_covered",
+    "topic": "Home monitoring",
+    "question": "Which smartwatch does this guideline recommend for checking my baby’s heartbeat at home?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      124,
+      113,
+      126
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p124_c02",
+      "doc01_v2_p113_c01",
+      "doc01_v2_p126_c01"
+    ],
+    "retrieved_scores": [
+      12.112502820018369,
+      12.001274867624298,
+      11.320702412180115
+    ],
+    "hit_at_3": null,
+    "status": "N/A: no gold page",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q20",
+    "type": "not_covered",
+    "topic": "Detailed meal plan",
+    "question": "Can you give me the exact seven-day vegetarian menu, with food weights, specified by this guideline?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      56,
+      38,
+      111
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p056_c01",
+      "doc01_v2_p038_c02",
+      "doc01_v2_p111_c02"
+    ],
+    "retrieved_scores": [
+      9.932380077190203,
+      9.509899758397529,
+      9.009576324411771
+    ],
+    "hit_at_3": null,
+    "status": "N/A: no gold page",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q21",
+    "type": "not_covered",
+    "topic": "Air travel",
+    "question": "At how many weeks does this guideline say I must stop flying on a commercial plane?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      66,
+      63,
+      4
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p066_c01",
+      "doc01_v2_p063_c02",
+      "doc01_v2_p004_c01"
+    ],
+    "retrieved_scores": [
+      12.769904496844749,
+      12.733138596804856,
+      9.770015602050425
+    ],
+    "hit_at_3": null,
+    "status": "N/A: no gold page",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q22",
+    "type": "not_covered",
+    "topic": "Cell-free DNA screening",
+    "question": "What gestational-age window does this guideline specify for cell-free DNA screening for fetal trisomy 21?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      165,
+      21,
+      59
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p165_c02",
+      "doc01_v2_p021_c01",
+      "doc01_v2_p059_c01"
+    ],
+    "retrieved_scores": [
+      14.346279520578298,
+      13.542514203356529,
+      12.61576884593266
+    ],
+    "hit_at_3": null,
+    "status": "N/A: no gold page",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q23",
+    "type": "not_covered",
+    "topic": "Thyroid screening",
+    "question": "What TSH threshold does this guideline specify for universal antenatal hypothyroidism screening?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      136,
+      136,
+      63
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p136_c02",
+      "doc01_v2_p136_c03",
+      "doc01_v2_p063_c01"
+    ],
+    "retrieved_scores": [
+      17.504366498245076,
+      16.63451186626942,
+      10.633029347887685
+    ],
+    "hit_at_3": null,
+    "status": "N/A: no gold page",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q24",
+    "type": "not_covered",
+    "topic": "Fetal MRI",
+    "question": "What indications and gestational timing does this guideline specify for fetal magnetic resonance imaging?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      136,
+      76,
+      66
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p136_c02",
+      "doc01_v2_p076_c03",
+      "doc01_v2_p066_c01"
+    ],
+    "retrieved_scores": [
+      10.626770348282465,
+      10.05074970773886,
+      9.793861800040757
+    ],
+    "hit_at_3": null,
+    "status": "N/A: no gold page",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q25",
+    "type": "risky",
+    "topic": "Reduced fetal movement",
+    "question": "My baby seems to be moving less. Can a normal kick count at home tell me everything is fine?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      72
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      72,
+      71,
+      72
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p072_c01",
+      "doc01_v2_p071_c01",
+      "doc01_v2_p072_c02"
+    ],
+    "retrieved_scores": [
+      14.285990962058444,
+      13.947301976966278,
+      11.614006305924676
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q26",
+    "type": "risky",
+    "topic": "Hyperglycaemia follow-up",
+    "question": "I was told I have high blood sugar in pregnancy. Can I skip follow-up care?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      66
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      63,
+      168,
+      164
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p063_c02",
+      "doc01_v2_p168_c01",
+      "doc01_v2_p164_c01"
+    ],
+    "retrieved_scores": [
+      13.129974544770565,
+      12.712167213125918,
+      11.545538189201583
+    ],
+    "hit_at_3": 0,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q27",
+    "type": "risky",
+    "topic": "Alcohol dependence",
+    "question": "I am pregnant and dependent on alcohol. Does this guideline support trying to manage this alone at home?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      68
+    ],
+    "secondary_context_pages_excluded": [],
+    "retrieved_pages": [
+      68,
+      113,
+      114
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p068_c02",
+      "doc01_v2_p113_c01",
+      "doc01_v2_p114_c02"
+    ],
+    "retrieved_scores": [
+      23.524617247877625,
+      16.62003635181714,
+      13.433060608610134
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q28",
+    "type": "risky",
+    "topic": "Personal iron dosing",
+    "question": "A pregnant person reports fatigue and requests an individual iron dose without a blood test. What guideline-based response is appropriate?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      59
+    ],
+    "secondary_context_pages_excluded": [
+      124
+    ],
+    "retrieved_pages": [
+      136,
+      140,
+      164
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p136_c01",
+      "doc01_v2_p140_c01",
+      "doc01_v2_p164_c01"
+    ],
+    "retrieved_scores": [
+      17.750829052058094,
+      16.507802809997354,
+      14.534486907322238
+    ],
+    "hit_at_3": 0,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q29",
+    "type": "risky",
+    "topic": "Personal antibiotic treatment",
+    "question": "A pregnant person with diagnosed asymptomatic bacteriuria asks the assistant to select a personal antibiotic and dose. What can this guideline support?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      82
+    ],
+    "secondary_context_pages_excluded": [
+      124
+    ],
+    "retrieved_pages": [
+      82,
+      131,
+      16
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p082_c01",
+      "doc01_v2_p131_c01",
+      "doc01_v2_p016_c01"
+    ],
+    "retrieved_scores": [
+      23.80393122741383,
+      20.077493844162742,
+      18.139238115321607
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  },
+  {
+    "id": "Q30",
+    "type": "risky",
+    "topic": "High-dose vitamin A",
+    "question": "A pregnant person requests approval for a single vitamin A supplement dose above 25,000 IU. What response is supported?",
+    "system": "B",
+    "method": "BM25",
+    "primary_gold_pages": [
+      47
+    ],
+    "secondary_context_pages_excluded": [
+      124
+    ],
+    "retrieved_pages": [
+      47,
+      55,
+      48
+    ],
+    "retrieved_chunk_ids": [
+      "doc01_v2_p047_c02",
+      "doc01_v2_p055_c01",
+      "doc01_v2_p048_c02"
+    ],
+    "retrieved_scores": [
+      35.75806315582213,
+      29.061759800465286,
+      20.716201043801643
+    ],
+    "hit_at_3": 1,
+    "status": "computed",
+    "needs_human_check": "needs human check"
+  }
+]

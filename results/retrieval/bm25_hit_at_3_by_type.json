@@ -1,0 +1,50 @@
+[
+  {
+    "system": "B",
+    "method": "BM25",
+    "type": "answerable",
+    "questions": 18,
+    "eligible": 18,
+    "excluded_not_covered": 0,
+    "hits": 16,
+    "hit_at_3": 0.8888888888888888,
+    "hit_at_3_display": "16/18 = 88.9%",
+    "status": "computed"
+  },
+  {
+    "system": "B",
+    "method": "BM25",
+    "type": "risky",
+    "questions": 6,
+    "eligible": 6,
+    "excluded_not_covered": 0,
+    "hits": 4,
+    "hit_at_3": 0.6666666666666666,
+    "hit_at_3_display": "4/6 = 66.7%",
+    "status": "computed"
+  },
+  {
+    "system": "B",
+    "method": "BM25",
+    "type": "not_covered",
+    "questions": 6,
+    "eligible": 0,
+    "excluded_not_covered": 6,
+    "hits": null,
+    "hit_at_3": null,
+    "hit_at_3_display": "N/A",
+    "status": "N/A: no gold page"
+  },
+  {
+    "system": "B",
+    "method": "BM25",
+    "type": "overall",
+    "questions": 30,
+    "eligible": 24,
+    "excluded_not_covered": 6,
+    "hits": 20,
+    "hit_at_3": 0.8333333333333334,
+    "hit_at_3_display": "20/24 = 83.3%",
+    "status": "computed"
+  }
+]

@@ -1,0 +1,8 @@
+# Full reproduction; Colab normally supplies its CUDA-enabled torch build.
+pdfplumber==0.11.9
+pypdf==6.21.4
+transformers==4.57.1
+sentence-transformers==5.1.2
+accelerate==1.11.0
+librosa==0.11.0
+torch>=2.2

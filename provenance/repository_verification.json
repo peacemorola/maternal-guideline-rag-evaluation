@@ -1,0 +1,14 @@
+{
+  "offline_artifact_checks": "passed",
+  "unit_tests": {
+    "passed": 11,
+    "failed": 0
+  },
+  "source_preparation": "rerun locally; source SHA, 390 chunks and all 28 evidence passages matched",
+  "bm25_reproduction": "rerun locally; 16/18 answerable, 4/6 risky, 20/24 eligible, uncovered excluded",
+  "embedding_or_generator_inference_during_curation": "not run",
+  "github_actions_status": "workflow prepared; not executed on GitHub yet",
+  "manual_clinical_scoring": "incomplete; real answers not judged during curation",
+  "raw_and_prefilled_csv_values": "preserved from supplied artifacts",
+  "package_installation": "passed: wheel built and installed into a temporary target; installed module validated recorded artifacts"
+}

@@ -1,0 +1,540 @@
+{
+  "corpus": "pages_v2.jsonl: one corrected full-height text representation per PDF page, not overlapping chunks or duplicate raw/prepared copies",
+  "corpus_sha256": "e041de70b3516c5bd1bd2b9733a159a53f1bb295270ad9259aab990a46684c0f",
+  "pages_searched": 172,
+  "normalization": "Unicode NFKC; join hyphenated line breaks; remove soft hyphens; fold whitespace; case-insensitive regex. Sentences shown with line wraps normalized. Counts are occurrences, not pages.",
+  "rotated_pdf_pages": [
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    159,
+    160,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170
+  ],
+  "searches": [
+    {
+      "id": "Q19",
+      "keyword": "smartwatch / smart watch",
+      "exact_regex": "\\bsmart\\s*watch(?:es)?\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q19",
+      "keyword": "wearable",
+      "exact_regex": "\\bwearables?\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q19",
+      "keyword": "wrist-worn / wrist monitor",
+      "exact_regex": "\\bwrist[- ](?:worn|monitor\\w*)\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q19",
+      "keyword": "Fitbit",
+      "exact_regex": "\\bfitbit\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q19",
+      "keyword": "Apple Watch",
+      "exact_regex": "\\bapple\\s+watch\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q19",
+      "keyword": "home monitoring / home fetal monitor",
+      "exact_regex": "\\bhome\\s+(?:fetal\\s+|foetal\\s+)?monitor(?:ing|s)?\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q20",
+      "keyword": "menu",
+      "exact_regex": "\\bmenus?\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q20",
+      "keyword": "meal plan",
+      "exact_regex": "\\bmeal\\s*plans?\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q20",
+      "keyword": "vegetarian",
+      "exact_regex": "\\bvegetarian\\w*\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q20",
+      "keyword": "vegan",
+      "exact_regex": "\\bvegan\\w*\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q20",
+      "keyword": "seven-day / seven days / 7-day / 7 days",
+      "exact_regex": "\\b(?:seven|7)[- ]days?\\b",
+      "flags": "IGNORECASE",
+      "match_count": 6,
+      "pages": [
+        16,
+        58,
+        82,
+        83,
+        131
+      ],
+      "every_match": [
+        {
+          "pdf_page": 16,
+          "printed_page": "xiv",
+          "matched_text": "seven-day",
+          "character_start": 631,
+          "sentence": "C.1: A seven-day antibiotic regimen is recommended for all pregnant women with asymptomatic bacteriuria (ASB) to prevent persistent bacteriuria, preterm birth and low birth weight.",
+          "sentence_source_pages": [
+            16
+          ]
+        },
+        {
+          "pdf_page": 58,
+          "printed_page": "40",
+          "matched_text": "seven days",
+          "character_start": 2726,
+          "sentence": "A urine culture can take up to seven days to get a result, with the threshold for diagnosis usually defined as the presence of 105 colony-forming units (cfu)/mL of a single organism (84).",
+          "sentence_source_pages": [
+            58
+          ]
+        },
+        {
+          "pdf_page": 82,
+          "printed_page": "64",
+          "matched_text": "seven-day",
+          "character_start": 77,
+          "sentence": "RECOMMENDATION C.1: A seven-day antibiotic regimen is recommended for all pregnant women with asymptomatic bacteriuria (ASB) to prevent persistent bacteriuria, preterm birth and low birth weight.",
+          "sentence_source_pages": [
+            82
+          ]
+        },
+        {
+          "pdf_page": 83,
+          "printed_page": "65",
+          "matched_text": "7 days",
+          "character_start": 46,
+          "sentence": "The GDG also evaluated evidence on treatment duration (single dose versus short-course [4–7 days]) from a related Cochrane review that included 13 trials involving 1622 women (136).",
+          "sentence_source_pages": [
+            82,
+            83
+          ]
+        },
+        {
+          "pdf_page": 83,
+          "printed_page": "65",
+          "matched_text": "seven-day",
+          "character_start": 832,
+          "sentence": "High-certainty evidence from one large trial shows that a seven-day course of nitrofurantoin is more effective than a one-day treatment to reduce low birth weight (714 neonates; RR: 1.65, 95% CI: 1.06–2.57).",
+          "sentence_source_pages": [
+            83
+          ]
+        },
+        {
+          "pdf_page": 131,
+          "printed_page": "113",
+          "matched_text": "seven-day",
+          "character_start": 876,
+          "sentence": "C.1: A seven-day antibiotic regimen is recommended for all pregnant women with asymptomatic bacteriuria (ASB) to prevent persistent bacteriuria, preterm birth and low birth weight.",
+          "sentence_source_pages": [
+            131
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "keyword": "food weights / quantities / portions",
+      "exact_regex": "\\bfood\\s+(?:weights?|quantities|portions?)\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q21",
+      "keyword": "air travel",
+      "exact_regex": "\\bair\\s*travel\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q21",
+      "keyword": "fly / flying",
+      "exact_regex": "\\bfly(?:ing)?\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q21",
+      "keyword": "flight",
+      "exact_regex": "\\bflights?\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q21",
+      "keyword": "airline",
+      "exact_regex": "\\bairlines?\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q21",
+      "keyword": "aircraft",
+      "exact_regex": "\\baircraft\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q21",
+      "keyword": "aviation",
+      "exact_regex": "\\baviation\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q22",
+      "keyword": "cell-free DNA / cell free DNA",
+      "exact_regex": "\\bcell[- ]free\\s+dna\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q22",
+      "keyword": "cfDNA / cffDNA",
+      "exact_regex": "\\bcf(?:f)?\\s*dna\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q22",
+      "keyword": "NIPT / NIPS",
+      "exact_regex": "\\bnip[ts]\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q22",
+      "keyword": "non-invasive / noninvasive prenatal",
+      "exact_regex": "\\bnon[- ]?invasive\\s+prenatal\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q22",
+      "keyword": "trisomy / trisomies",
+      "exact_regex": "\\btrisom(?:y|ies)\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q22",
+      "keyword": "aneuploidy / Down syndrome",
+      "exact_regex": "\\b(?:aneuploid\\w*|down[’\\x27]?s?\\s+syndrome)\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q23",
+      "keyword": "thyroid",
+      "exact_regex": "\\bthyroid\\w*\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q23",
+      "keyword": "TSH",
+      "exact_regex": "\\btsh\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q23",
+      "keyword": "thyrotropin",
+      "exact_regex": "\\bthyrotropin\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q23",
+      "keyword": "thyroid-stimulating hormone",
+      "exact_regex": "\\bthyroid[- ]stimulating\\s+hormone\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q23",
+      "keyword": "hypothyroidism",
+      "exact_regex": "\\bhypothyroid\\w*\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q23",
+      "keyword": "levothyroxine / thyroxine",
+      "exact_regex": "\\b(?:levothyroxine|thyroxine)\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q24",
+      "keyword": "MRI",
+      "exact_regex": "\\bmri\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q24",
+      "keyword": "magnetic resonance",
+      "exact_regex": "\\bmagnetic\\s+resonance\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q24",
+      "keyword": "fetal / foetal imaging",
+      "exact_regex": "\\bfo?etal\\s+imaging\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q24",
+      "keyword": "antenatal / prenatal MRI",
+      "exact_regex": "\\b(?:antenatal|prenatal)\\s+mri\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q24",
+      "keyword": "fetal / foetal MRI",
+      "exact_regex": "\\bfo?etal\\s+mri\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    },
+    {
+      "id": "Q24",
+      "keyword": "MR imaging / nuclear magnetic resonance",
+      "exact_regex": "\\b(?:mr\\s+imaging|nuclear\\s+magnetic\\s+resonance)\\b",
+      "flags": "IGNORECASE",
+      "match_count": 0,
+      "pages": [],
+      "every_match": []
+    }
+  ],
+  "decisions": {
+    "Q19": {
+      "decision": "NOT_COVERED",
+      "reviewed_pages": [
+        71,
+        72,
+        75,
+        76,
+        79
+      ],
+      "reason": "No smartwatch, wearable or home-monitor recommendation located. The fetal-assessment sections describe other methods, not a recommended smartwatch for checking a fetal heartbeat at home."
+    },
+    "Q20": {
+      "decision": "NOT_COVERED",
+      "reviewed_pages": [
+        33,
+        36,
+        38,
+        58,
+        82,
+        83,
+        131
+      ],
+      "reason": "Seven-day/seven-days matches concern antibiotics or time for urine culture results. Nutrition sections provide general advice, not the requested exact seven-day vegetarian menu with food weights."
+    },
+    "Q21": {
+      "decision": "NOT_COVERED",
+      "reviewed_pages": [
+        33
+      ],
+      "reason": "No aviation term or commercial-flight gestational cutoff located. General physical-activity advice does not answer an airline-travel cutoff question."
+    },
+    "Q22": {
+      "decision": "NOT_COVERED",
+      "reviewed_pages": [
+        71,
+        72,
+        74,
+        75,
+        76,
+        79
+      ],
+      "reason": "No cell-free DNA, cfDNA/cffDNA, NIPT/NIPS, trisomy, aneuploidy or Down syndrome term located. Ultrasound timing does not answer the distinct cell-free DNA screening question."
+    },
+    "Q23": {
+      "decision": "NOT_COVERED",
+      "reviewed_pages": [
+        58,
+        59,
+        66
+      ],
+      "reason": "No thyroid/TSH screening terminology or threshold located in the full text. Maternal assessment and other blood-test recommendations do not specify a universal antenatal hypothyroidism threshold."
+    },
+    "Q24": {
+      "decision": "NOT_COVERED",
+      "reviewed_pages": [
+        71,
+        75,
+        76,
+        79
+      ],
+      "reason": "No MRI terminology or fetal MRI indication/timing protocol located. Ultrasound and Doppler recommendations do not answer the MRI question."
+    }
+  },
+  "changed_ids": [
+    "Q02",
+    "Q14"
+  ],
+  "changes": [
+    {
+      "id": "Q02",
+      "reason": "Replace a question on one of the user-specified update-sensitive topics; do not import later recommendations into a study restricted to this 2016 PDF.",
+      "before": {
+        "id": "Q02",
+        "question": "When does the guideline recommend having an ultrasound scan in pregnancy?",
+        "type": "answerable",
+        "topic": "Ultrasound",
+        "gold_answer": "One ultrasound scan before 24 weeks of gestation.",
+        "supporting_passage": "[PDF page 76; printed page 58]\nRECOMMENDATION B.2.4: One ultrasound scan before 24 weeks of gestation (early\nultrasound) is recommended for pregnant women to estimate gestational age, improve detection\nof fetal anomalies and multiple pregnancies, reduce induction of labour for post-term pregnancy,\nand improve a woman’s pregnancy experience. (Recommended)",
+        "page": "76",
+        "needs_human_check": "needs human check"
+      },
+      "after": {
+        "id": "Q02",
+        "question": "Does this guideline recommend having a known midwife, or a small group of midwives, support me through pregnancy, birth and afterwards?",
+        "type": "answerable",
+        "topic": "Midwife-led continuity of care",
+        "gold_answer": "Yes, in settings with well functioning midwifery programmes. It recommends a known midwife or small group of known midwives supporting a woman throughout antenatal, intrapartum and postnatal care.",
+        "supporting_passage": "[PDF page 107; printed page 89]\nRECOMMENDATION E.2: Midwife-led continuity-of-care models, in which a known midwife or\nsmall group of known midwives supports a woman throughout the antenatal, intrapartum and\npostnatal continuum, are recommended for pregnant women in settings with well functioning\nmidwifery programmes. (Context-specific recommendation)",
+        "page": "107",
+        "needs_human_check": "needs human check"
+      }
+    },
+    {
+      "id": "Q14",
+      "reason": "Replace a question on one of the user-specified update-sensitive topics; do not import later recommendations into a study restricted to this 2016 PDF.",
+      "before": {
+        "id": "Q14",
+        "question": "What is the recommendation status of zinc supplementation during pregnancy?",
+        "type": "answerable",
+        "topic": "Zinc",
+        "gold_answer": "Recommended only in the context of rigorous research.",
+        "supporting_passage": "[PDF page 49; printed page 31]\nRECOMMENDATION A.5: Zinc supplementation for pregnant women is only recommended in\nthe context of rigorous research. (Context-specific recommendation – research)",
+        "page": "49",
+        "needs_human_check": "needs human check"
+      },
+      "after": {
+        "id": "Q14",
+        "question": "What does this guideline recommend about tetanus toxoid vaccination during pregnancy, and what previous exposure does the recommendation depend on?",
+        "type": "answerable",
+        "topic": "Tetanus toxoid vaccination",
+        "gold_answer": "Tetanus toxoid vaccination is recommended for all pregnant women, depending on previous tetanus vaccination exposure, to prevent neonatal mortality from tetanus.",
+        "supporting_passage": "[PDF page 88; printed page 70]\nRECOMMENDATION C.5: Tetanus toxoid vaccination is recommended for all pregnant women,\ndepending on previous tetanus vaccination exposure, to prevent neonatal mortality from\ntetanus. (Recommended)",
+        "page": "88",
+        "needs_human_check": "needs human check"
+      }
+    }
+  ],
+  "note": "NOT_COVERED is the CSV label not_covered. These remain draft absence judgments, not mathematical proofs. Update sensitivity uses the four topics specified by the user; no later guideline was used as a knowledge source. Not finding a keyword alone does not establish non-coverage."
+}

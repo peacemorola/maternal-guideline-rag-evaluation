@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this exploratory research software, cite it and the original WHO source separately."
+title: "Evaluating a retrieval-based maternal health guideline assistant"
+type: software
+authors:
+  - family-names: Oyeyemi
+    given-names: Morola
+version: 0.1.0
+license: MIT
+abstract: "An exploratory fixed-source retrieval and abstention evaluation. Human scoring and clinical validation are incomplete."
